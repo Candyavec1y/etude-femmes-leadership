@@ -1,0 +1,28 @@
+# LISTE BLANCHE : tout est ignoré par défaut.
+# Un nouveau fichier n'est publié que s'il est autorisé ci-dessous.
+/*
+
+# --- Ce qui peut être publié ---
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/analyse.py
+!/graphiques/
+/graphiques/*
+!/graphiques/*.png
+
+# --- Jamais publié, même si une règle ci-dessus change ---
+# (noms, e-mails, téléphones, entretiens, réponses brutes)
+/prive/
+
+# Travail pas encore terminé
+/en_cours/
+
+# Formats de données et documents
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.ipynb
+.env
+.DS_Store
